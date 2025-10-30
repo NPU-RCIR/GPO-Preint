@@ -37,7 +37,7 @@ Event cameras, as bio-inspired sensors, are asynchronously triggered with high-t
 ## Updates
 - [x] Paper
 - [x] Video Demo
-- [ ] Core Algorithm Implementation
+- [x] Core Algorithm Implementation
 - [ ] Event-inertial Odometry Integration
 
 
