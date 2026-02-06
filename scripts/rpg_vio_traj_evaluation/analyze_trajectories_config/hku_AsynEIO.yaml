@@ -1,0 +1,37 @@
+Datasets:
+  dark_normal:
+    label: dark_normal
+  hdr_agg:
+    label: hdr_agg
+  hdr_circle:
+    label: hdr_circle
+  hdr_slow:
+    label: hdr_slow
+  hdr_tran_rot:
+    label: hdr_tran_rot
+  hku_agg_rot:
+    label: hku_agg_rot
+  hku_agg_trans:
+    label: hku_agg_tran
+  hku_agg_small:
+    label: hku_agg_small
+  hku_agg_walk:
+    label: hku_agg_walk
+    
+Algorithms:
+  gpif:
+    fn: traj_est
+    label: GPIF
+  preint: 
+    fn: traj_est
+    label: Preint.
+  extpreint: 
+    fn: traj_est
+    label: ExtPreint.
+  gpp: 
+    fn: traj_est
+    label: GPP
+  gpp_ast:
+    fn: traj_est
+    label: GPP-AST
+RelDistances: []

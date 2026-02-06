@@ -21,8 +21,8 @@
 </div>
 
 <h3 align="center">
-  <a href="https://arxiv.org/abs/2412.08909">Paper</a> 
-  | <a href="">Video</a> 
+  <a href="https://ieeexplore.ieee.org/abstract/document/11242034">Paper</a> 
+  | <a href="https://www.bilibili.com/video/BV19aF6zXEzP/?spm_id_from=333.1387.upload.video_card.click&vd_source=912f2228538c259e40c7be70e048d466">Video</a> 
   </h3>
 
 ## Abstract
@@ -36,20 +36,41 @@ Event cameras, as bio-inspired sensors, are asynchronously triggered with high-t
 
 ## Updates
 - [x] Paper
-- [x] Video Demo
-- [x] Core Algorithm Implementation
-- [ ] Event-inertial Odometry Integration
+- [x] Video demo
+- [x] Core algorithm implementation
+- [x] Release raw trajectory results for [AsynEIO,2025](https://ieeexplore.ieee.org/abstract/document/11123158)
 
-
+## Run the Evaluation
+The trajectory evaluation process of this project is powered by the [rpg_trajectory_evaluation toolbox](https://github.com/uzh-rpg/rpg_trajectory_evaluation.git) developed by the Robotics and Perception Group (UZH). This repository integrates a customized version of rpg_trajectory_evaluation. We have modified it to simultaneously generate comprehensive error tables for both rotation (orientation) and translation estimation. The evaluation pipeline has been tested on Ubuntu 20.04 with Python 3.9.18.
+```bash
+git clone https://github.com/NPU-RCIR/GPO-Preint.git
+cd GPO-Preint/scripts/rpg_vio_traj_evaluation
+python scripts/analyze_trajectories.py hku_AsynEIO.yaml --output_dir=./results/hku_AsynEIO --results_dir=./results/hku_AsynEIO --platform laptop --plot_trajectories --odometry_error_per_dataset --rmse_table --recalculate_errors
+```
 
 ## Citation
 If you find this work useful, please cite our paper:
 
 ```bib
-@article{wang2024continuous,
-  title={Continuous Gaussian Process Pre-Optimization for Asynchronous Event-Inertial Odometry},
+@article{wang2025continuous,
+  title={Continuous Gaussian process pre-optimization for asynchronous event-inertial odometry},
   author={Wang, Zhixiang and Li, Xudong and Zhang, Yizhai and Zhang, Fan and Huang, Panfeng},
-  journal={arXiv preprint arXiv:2412.08909},
-  year={2024}
+  journal={IEEE Robotics and Automation Letters},
+  volume={11},
+  number={1},
+  pages={282--289},
+  year={2025},
+  publisher={IEEE}
+}
+
+@article{wang2025asyneio,
+  title={AsynEIO: Asynchronous Monocular Event-Inertial Odometry Using Gaussian Process Regression}, 
+  author={Wang, Zhixiang and Li, Xudong and Zhang, Yizhai and Zhang, Fan and Huang, Panfeng},
+  journal={IEEE Transactions on Robotics}, 
+  volume={41},
+  number={},
+  year={2025},
+  pages={5020-5039},
+  publisher={IEEE}
 }
 ```

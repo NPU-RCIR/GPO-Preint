@@ -1,0 +1,30 @@
+Datasets:
+  desk_f1:
+    label: desk_f1
+  hdr_f1:
+    label: hdr_f1
+  robot_f1:
+    label: robot_f1
+  mountain_f1:
+    label: mountain_f1
+  sofa_f1:
+    label: sofa_f1
+  vicon_hdr:
+    label: vicon_hdr
+Algorithms:
+  gpif:
+    fn: traj_est
+    label: GPIF
+  preint: 
+    fn: traj_est
+    label: Preint
+  extpreint: 
+    fn: traj_est
+    label: ExtPreint.
+  gpp: 
+    fn: traj_est
+    label: GPP
+  gpp_ast:
+    fn: traj_est
+    label: GPP-AST
+RelDistances: []

@@ -1,0 +1,51 @@
+Datasets:
+  in_45_2:
+    label: in_45_2
+  in_45_4:
+    label: in_45_4
+  in_45_9:
+    label: in_45_9
+  in_for_9:
+    label: in_for_9
+  in_for_10:
+    label: in_for_10
+  out_for_5:
+    label: out_for_5
+  in_45_12:
+    label: in_45_12
+  in_45_13:
+    label: in_45_13
+  in_45_14:
+    label: in_45_14
+  in_for_3:
+    label: in_for_3
+  in_for_5:
+    label: in_for_5
+  in_for_6:
+    label: in_for_6
+  in_for_7:
+    label: in_for_7
+  out_for_1:
+    label: out_for_1
+  out_for_3:
+    label: out_for_3
+  out_45_1:
+    label: out_45_1
+
+Algorithms:
+  gpif:
+    fn: traj_est
+    label: GPIF
+  preint: 
+    fn: traj_est
+    label: Preint
+  gpp: 
+    fn: traj_est
+    label: GPP
+  extpreint: 
+    fn: traj_est
+    label: ExtPreint.
+  gpp_ast:
+    fn: traj_est
+    label: GPP-AST
+RelDistances: []
